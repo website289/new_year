@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday Surprise</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#ff758c,#ffb199);
+    font-family: Arial,sans-serif;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 25px;
+    width: 85%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px #0003;
+}
+
+h1 {
+    color: #ff4081;
+}
+
+button {
+    background: #ff4081;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    border-radius: 30px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+#wish {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1s ease;
+}
+
+#wish h2 {
+    color: #ff4081;
+    font-size: 30px;
+}
+
+#wish p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎁 A Special Surprise!</h1>
+    <p>Someone has a special wish for you ❤️</p>
+
+    <button onclick="openWish()">OPEN 🎉</button>
+
+    <div id="wish">
+        <h2>🎂 Happy Birthday! 🥳</h2>
+
+        <p>
+        ❤️ Wishing you a very Happy Birthday! ❤️
+        <br><br>
+        May your life be filled with endless happiness,
+        love, success and beautiful memories.
+        <br><br>
+        May all your dreams come true.
+        Keep smiling and stay blessed! 🎁🎈
+        <br><br>
+        💖 Lots of love! 💖
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+function openWish() {
+    document.getElementById("wish").style.display = "block";
+}
+</script>
+
+</body>
+</html>
